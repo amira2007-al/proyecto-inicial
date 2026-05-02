@@ -1,0 +1,10 @@
+h1 {
+  text-align: center;
+  margin 20px; /* margen */
+  color :red;
+  font: 16px;
+}
+p{
+  text-align: end;
+  margin 30px; 
+}
